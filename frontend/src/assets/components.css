@@ -1,0 +1,111 @@
+p {
+  text-align: center;
+  width: 100%;
+}
+
+a {
+  color: #76d099;
+}
+
+.cascade-form {
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-soft);
+  color: var(--fg);
+  border: 2px solid rgb(from var(--fg) r g b/0.1);
+  border-radius: 1.5rem;
+  padding: 0rem 3rem;
+  padding-bottom: 2.5rem;
+  min-width: 30rem;
+  width: 40vh;
+  min-height: max-content;
+  gap: 2rem;
+  transition: all 200ms ease-in-out;
+}
+.cascade-form h1 {
+  font-size: 3.5rem;
+  text-align: center;
+  margin-top: 5rem;
+  margin-bottom: 0;
+}
+
+.form-input {
+  display: flex;
+  position: relative;
+  color: var(--fg-2);
+  height: 2.75rem;
+  line-height: 1.6em;
+  border: 2px solid var(--fg-2);
+  border-radius: 0.6rem;
+}
+.form-input legend {
+  color: var(--fg);
+  padding: 0 0.5rem;
+  line-height: 0.5rem;
+}
+.form-input input {
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  font-size: 1.05rem;
+  flex-grow: 1;
+  border: none;
+  background: none;
+  outline: none;
+  caret-color: var(--fg);
+  color: var(--fg);
+}
+.form-input input::placeholder {
+  color: rgb(from var(--fg) r g b/0.45);
+}
+.form-input .input-icon {
+  color: var(--fg-2);
+  width: 1.8rem;
+  height: 1.8rem;
+  margin-top: auto;
+  margin-bottom: auto;
+  margin-left: 0rem;
+  margin-right: 0.5rem;
+  cursor: text;
+}
+.form-input .error-message {
+  font-size: 0.9em;
+  position: absolute;
+  bottom: -1.65em;
+  color: #fe4a49;
+}
+
+.error {
+  color: #fe4a49;
+  border-color: #fe4a49;
+}
+.error > legend {
+  color: #fe4a49;
+}
+
+.submit-button {
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  font-weight: 500;
+  font-size: 1.8rem;
+  color: #313131;
+  background-color: #76d099;
+  height: 4rem;
+  border-radius: 0.8rem;
+  border: 2px solid rgb(from var(--bg) r g b/0.4);
+  width: 70%;
+  margin: auto;
+  transition: all 100ms ease-out;
+}
+.submit-button:not(.valid) {
+  background-color: #375a44;
+  color: #222222;
+}
+.submit-button.valid:hover {
+  cursor: pointer;
+  transform: scale(1.02);
+}
+.submit-button.valid:active {
+  cursor: pointer;
+  transform: scale(0.98);
+}
+
+/*# sourceMappingURL=components.css.map */

@@ -1,0 +1,38 @@
+@use 'defs';
+
+:root {
+    --bg: #{defs.$black};
+    --bg-soft: #{defs.$black-soft};
+    --bg-mute: #{defs.$black-mute};
+    --fg: #{defs.$text-dark-1};
+    --fg-2: #{defs.$text-dark-2};
+
+    background-color: var(--bg);
+
+    line-height: 1.6;
+    font-family: defs.$fonts;
+    font-size: 15px;
+    text-rendering: geometricPrecision;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+
+    @media (prefers-color-scheme: light) {
+        --bg: #{defs.$white};
+        --bg-soft: #{defs.$white-soft};
+        --bg-mute: #{defs.$white-mute};
+        --fg: #{defs.$text-light-1};
+        --fg-2: #{defs.$text-light-2};
+    }
+}
+
+main {
+    background-color: var(--bg);
+    color: var(--fg);
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    min-height: 100vh;
+}

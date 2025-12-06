@@ -1,0 +1,137 @@
+@use 'defs';
+
+p {
+    text-align: center;
+    width: 100%;
+}
+
+a {
+    color: defs.$primary;
+}
+
+.cascade-form {
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+
+    background-color: var(--bg-soft);
+    color: var(--fg);
+
+    border: 2px solid rgb(from var(--fg) r g b / 0.1);
+    border-radius: 1.5rem;
+
+    padding: 0rem 3rem;
+    padding-bottom: 2.5rem;
+
+    min-width: 30rem;
+    width: 40vh;
+
+    min-height: max-content;
+
+    gap: 2rem;
+
+    transition: all 200ms ease-in-out;
+
+    h1 {
+        font-size: 3.5rem;
+        text-align: center;
+        margin-top: 5rem;
+        margin-bottom: 0;
+    }
+}
+
+.form-input {
+    display: flex;
+    position: relative;
+
+    color: var(--fg-2);
+    height: 2.75rem;
+    line-height: 1.6em;
+    border: 2px solid var(--fg-2);
+
+    border-radius: 0.6rem;
+
+    legend {
+        color: var(--fg);
+        padding: 0 0.5rem;
+        line-height: 0.5rem;
+    }
+
+    input {
+        font-family: defs.$fonts;
+        font-size: 1.05rem;
+        flex-grow: 1;
+
+        border: none;
+        background: none;
+
+        outline: none;
+        caret-color: var(--fg);
+        color: var(--fg);
+
+        &::placeholder {
+            color: rgb(from var(--fg) r g b / 0.45);
+        }
+    }
+
+    .input-icon {
+        color: var(--fg-2);
+        width: 1.8rem;
+        height: 1.8rem;
+
+        margin-top: auto;
+        margin-bottom: auto;
+        margin-left: 0rem;
+        margin-right: 0.5rem;
+
+        cursor: text;
+    }
+
+    .error-message {
+        font-size: 0.9em;
+        position: absolute;
+        bottom: -1.65em;
+        // color: #f56476;
+        color: defs.$error;
+    }
+}
+
+.error {
+    color: defs.$error;
+    border-color: defs.$error;
+
+    > legend {
+        color: defs.$error;
+    }
+}
+
+.submit-button {
+    font-family: defs.$fonts;
+    font-weight: 500;
+    font-size: 1.8rem;
+    color: defs.$gray-text;
+    background-color: defs.$primary;
+    height: 4rem;
+    border-radius: 0.8rem;
+    border: 2px solid rgb(from var(--bg) r g b / 0.4);
+    width: 70%;
+    margin: auto;
+
+    transition: all 100ms ease-out;
+
+    &:not(.valid) {
+        background-color: defs.$primary-dim;
+        color: defs.$black-soft;
+    }
+
+    &.valid {
+        &:hover {
+            cursor: pointer;
+            transform: scale(1.02);
+        }
+        &:active {
+            cursor: pointer;
+            transform: scale(0.98);
+        }
+    }
+}

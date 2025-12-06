@@ -1,0 +1,10 @@
+{
+    "restartable": "rs",
+    "ignore": [".git", "node_modules/**/node_modules", "dist/"],
+    "ext": "ts,json",
+    "watch": "src",
+    "verbose": true,
+    "execMap": {
+        "ts": "tsc && node dist/src/index.js"
+    }
+}
